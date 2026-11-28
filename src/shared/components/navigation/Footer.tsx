@@ -90,7 +90,7 @@ export function Footer() {
             <address className="not-italic text-gray-300 space-y-2">
               <p>{restaurant?.address || "Barrigada Heights, Guam 96913"}</p>
               <p>Phone: {formatPhoneNumber(restaurant?.phone_number) || "+1 (702) 742-1168"}</p>
-              <p>Email: {restaurant?.contact_email || "ShimizuTechnology@gmail.com"}</p>
+              <p>Email: {restaurant?.contact_email || "hello@shimizu-technology.com"}</p>
             </address>
           </div>
         </div>
